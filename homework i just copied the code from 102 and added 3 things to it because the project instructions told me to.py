@@ -97,7 +97,7 @@ def show_help():
     print(Fore.GREEN + "- Offer packing tips (say 'packing')")
     print(Fore.GREEN + "- Tell a joke (say 'joke')")
     print(Fore.GREEN + '- Tell you the time in all of the destinations I give you (say "time")')
-    print(Fore.GREEN + '- Book you a hote (say "booking")')
+    print(Fore.GREEN + '- Book you a hotel (say "booking")')
     print(Fore.CYAN + "Type 'exit' or 'bye' to end.\n")
 
 def chat():
