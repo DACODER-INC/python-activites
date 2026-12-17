@@ -140,7 +140,7 @@ def movie_choice():
 
         while True:
             a = input(Fore.YELLOW + '\nWould you like more recommendations? (yes/no): ').strip().lower()
-
+            
             if a == 'no':
                 print(Fore.GREEN + f'\nEnjoy your movie picks, {name}! 🎬🍿')
                 break
